@@ -1,0 +1,121 @@
+const books = [
+  {
+    "bookId": 1,
+    "bookName": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "image": "https://i.ibb.co.com/khHN7Pk/9780143454212.jpg",
+    "review": "'The Great Gatsby' by F. Scott Fitzgerald is a timeless masterpiece that delves into the decadence and disillusionment of the Jazz Age. Set in the Roaring Twenties, the novel unveils the enigmatic Jay Gatsby's extravagant parties, masking a pursuit of lost love. Narrated by Nick Carraway, the story explores themes of wealth, love, and the American Dream, drawing readers into a vivid portrayal of the glittering yet elusive world of the East and West Egg. Fitzgerald's prose is both poetic and haunting, weaving a compelling narrative that transcends its era. A poignant exploration of societal excess and the human condition, 'The Great Gatsby' remains a literary gem that resonates across generations.",
+    "totalPages": 192,
+    "rating": 4.5,
+    "category": "Classic",
+    "tags": ["Fiction", "Romance"],
+    "publisher": "Scribner",
+    "yearOfPublishing": 1925
+  },
+  {
+    "bookId": 2,
+    "bookName": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "image": "https://i.ibb.co.com/0cv102J/To-Kill-a-Mockingbird.webp",
+    "review": "'To Kill a Mockingbird' is a profound exploration of racial injustice and moral growth in the American South. Through the eyes of young Scout Finch, Harper Lee crafts a deeply moving narrative about her father Atticus defending a Black man falsely accused of a crime. The novel is a timeless commentary on empathy, compassion, and the complexity of human nature. Lee's storytelling is both tender and unflinching, creating characters that have become part of the cultural consciousness. It remains one of the most important American novels ever written, winning the Pulitzer Prize and influencing generations of readers and writers alike.",
+    "totalPages": 281,
+    "rating": 4.8,
+    "category": "Fiction",
+    "tags": ["Drama", "Social Justice"],
+    "publisher": "J.B. Lippincott & Co.",
+    "yearOfPublishing": 1960
+  },
+  {
+    "bookId": 3,
+    "bookName": "1984",
+    "author": "George Orwell",
+    "image": "https://i.ibb.co.com/MprDyVt/51-BIA4rrae-L-AC-UF1000-1000-QL80.jpg",
+    "review": "George Orwell's '1984' is a chilling dystopian masterpiece that remains as relevant today as when it was first published. Set in a totalitarian superstate, the novel follows Winston Smith as he secretly rebels against the omnipresent surveillance of Big Brother. Orwell's vision of a world devoid of privacy, truth, and individual thought is both terrifying and prophetic. The concepts he introduced—doublethink, newspeak, thoughtcrime—have become part of our everyday vocabulary. A must-read that challenges readers to think critically about power, freedom, and the fragility of truth in modern society.",
+    "totalPages": 328,
+    "rating": 4.6,
+    "category": "Fiction",
+    "tags": ["Dystopian", "Political"],
+    "publisher": "Secker & Warburg",
+    "yearOfPublishing": 1949
+  },
+  {
+    "bookId": 4,
+    "bookName": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "image": "https://i.ibb.co.com/tYSWRfG/catcherrye-edited-1-800x.png",
+    "review": "J.D. Salinger's 'The Catcher in the Rye' is a landmark coming-of-age novel told through the distinctive voice of Holden Caulfield, a disenchanted teenager navigating the phoniness of the adult world. Set over a few days in New York City, the story captures adolescent alienation, identity crisis, and the painful transition from childhood innocence to adult complexity. Salinger's prose is raw, conversational, and deeply authentic, making Holden one of literature's most memorable and controversial protagonists. The novel continues to resonate with readers who find in Holden a mirror for their own anxieties and rebellions.",
+    "totalPages": 224,
+    "rating": 4.3,
+    "category": "Fiction",
+    "tags": ["Young Adult", "Identity"],
+    "publisher": "Little, Brown and Company",
+    "yearOfPublishing": 1951
+  },
+  {
+    "bookId": 5,
+    "bookName": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "image": "https://i.ibb.co.com/YdQDMpn/81me-ud-V63-L-AC-UF1000-1000-QL80.jpg",
+    "review": "Jane Austen's 'Pride and Prejudice' is a sparkling comedy of manners and a timeless love story. Following the spirited Elizabeth Bennet and the proud Mr. Darcy, Austen weaves a tale of misunderstanding, social pressure, and evolving affection that has captivated readers for over two centuries. The novel's wit, irony, and sharp social commentary are unmatched, offering both entertainment and insight into the constraints placed on women in Regency-era England. Austen's characters are so vividly drawn that they feel utterly alive, and the romance between Elizabeth and Darcy remains one of literature's greatest love stories.",
+    "totalPages": 279,
+    "rating": 4.7,
+    "category": "Classic",
+    "tags": ["Romance", "Satire"],
+    "publisher": "T. Egerton, Whitehall",
+    "yearOfPublishing": 1813
+  },
+  {
+    "bookId": 6,
+    "bookName": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "image": "https://i.ibb.co.com/xS8YvxL/81m-CE-uclx-L-UF1000-1000-QL80.jpg",
+    "review": "J.R.R. Tolkien's 'The Hobbit' is the quintessential adventure story—a richly imagined tale of Bilbo Baggins, a comfortable homebody thrust into an epic quest across Middle-earth. Tolkien's world-building is extraordinary, filled with dwarves, elves, dragons, and ancient magic that feels both fantastical and real. The novel is a perfect blend of humor, danger, and wonder, introducing readers to one of fiction's most beloved universes. Whether encountering trolls, riddles in the dark with Gollum, or the fearsome dragon Smaug, Bilbo's journey is one of courage, growth, and the discovery of inner strength.",
+    "totalPages": 310,
+    "rating": 4.9,
+    "category": "Fantasy",
+    "tags": ["Adventure", "Epic"],
+    "publisher": "Allen & Unwin",
+    "yearOfPublishing": 1937
+  },
+  {
+    "bookId": 7,
+    "bookName": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "image": "https://i.ibb.co.com/989qMRW/42844155.jpg",
+    "review": "J.K. Rowling's 'Harry Potter and the Sorcerer's Stone' launched one of the most beloved series in literary history. The story of an orphaned boy who discovers he is a wizard and enters the magical world of Hogwarts is pure enchantment. Rowling creates a universe so detailed and immersive that millions of readers feel they truly belong there. Full of warmth, humor, and genuine heart, the novel explores themes of friendship, courage, and the battle between good and evil. It's a book that captures the imagination of children and adults alike, and its magic never fades no matter how many times you read it.",
+    "totalPages": 309,
+    "rating": 4.8,
+    "category": "Fantasy",
+    "tags": ["Magic", "Young Adult"],
+    "publisher": "Bloomsbury",
+    "yearOfPublishing": 1997
+  },
+  {
+    "bookId": 8,
+    "bookName": "The Alchemist",
+    "author": "Paulo Coelho",
+    "image": "https://i.ibb.co.com/zS9jsdK/18144590.jpg",
+    "review": "Paulo Coelho's 'The Alchemist' is an enchanting philosophical novel about following one's dreams and listening to the soul of the world. The story follows Santiago, a young shepherd from Andalusia, on a journey to Egypt in search of treasure. Along the way, he learns about the Language of the World, the Soul of the World, and the importance of pursuing one's Personal Legend. Coelho's writing is deceptively simple yet profoundly moving, offering wisdom about life, love, and destiny. It has sold hundreds of millions of copies worldwide and continues to inspire readers to chase their dreams with courage and faith.",
+    "totalPages": 177,
+    "rating": 4.6,
+    "category": "Fiction",
+    "tags": ["Philosophical", "Adventure"],
+    "publisher": "HarperCollins",
+    "yearOfPublishing": 1988
+  },
+  {
+    "bookId": 9,
+    "bookName": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "image": "https://i.ibb.co.com/P6hfCmJ/Whats-App-Image-2024-05-22-at-11-21-25-2e21ae46.jpg",
+    "review": "Paula Hawkins' 'The Girl on the Train' is a gripping psychological thriller that keeps readers on the edge of their seats from start to finish. Rachel Watson commutes daily past a house where she imagines the perfect life of the couple inside—until she witnesses something shocking from the train window. The novel brilliantly weaves together multiple unreliable narrators, building tension and suspense with every chapter. Hawkins explores themes of obsession, memory, and domestic secrets in a way that is both chilling and deeply human. A compulsively readable page-turner that has redefined the domestic thriller genre.",
+    "totalPages": 316,
+    "rating": 4.2,
+    "category": "Mystery",
+    "tags": ["Suspense", "Psychological"],
+    "publisher": "Riverhead Books",
+    "yearOfPublishing": 2015
+  }
+];
+
+export default books;
